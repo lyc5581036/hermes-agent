@@ -20,6 +20,7 @@
 - [表达训练体系](./interview/2026-08-14-表达训练.md) — PREP/STAR 结构化表达，21天训练计划
 
 ### ⚙️ Hermes 配置
+- [Cron job 因模型配置漂移被跳过](./config/2026-08-17-cron-global-model-change-skip.md) — 全局切模型后旧cron被跳过处理
 - [审批 smart 模式](./config/2026-08-10-审批smart模式.md) — 免打扰审批配置
 - [升级踩坑](./config/2026-08-10-升级踩坑.md) — 升级冲突处理
 - [大模型调用上下文裁剪](./config/2026-08-10-上下文裁剪.md) — 只带需求相关文案，减少超时
